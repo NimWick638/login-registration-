@@ -42,7 +42,7 @@
                     @auth
                         <div class="flex flex-col gap-4">
                             <a
-                                href="{{ url('/dashboard') }}"
+                                href="{{ Auth::user()->is_admin ? route('admin.dashboard') : route('dashboard') }}"
                                 class="inline-block w-full px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg text-center transition duration-300 transform hover:scale-105"
                             >
                                 Dashboard
